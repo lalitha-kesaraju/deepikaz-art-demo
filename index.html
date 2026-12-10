@@ -93,6 +93,8 @@
   .price-block .row span:last-child{color:var(--rose);font-weight:bold;white-space:nowrap}
   .price-block .row .pop{font-size:10.5px;background:var(--rose);color:#ffe9b0;border-radius:99px;padding:2px 8px;margin-left:6px;vertical-align:middle}
   .price-block.cprice .row{cursor:default}
+  #customList .row{cursor:pointer}
+  #customList .row span:first-child{flex:1 1 auto}
   .price-block .row small{color:#8a6d3b;font-size:11.5px}
   .sel-line{margin:12px 22px 0;font-family:Arial,sans-serif;font-size:13.5px;color:#5c4b32;background:#eaf7ee;border:1px solid #bfe3c8;border-radius:10px;padding:10px 14px}
   /* ---------- Forms / panels ---------- */
@@ -383,16 +385,16 @@
 
       <h2 class="sec" id="customised-details">Customised Painting — Sizes &amp; Prices</h2>
       <p class="secsub">For portraits, full-body figure paintings, landscapes or any other painting — with good quality paints and varnish. Painted on a canvas sheet (unframed, rolled). Prices below are for up to 1 portrait.</p>
-      <div class="price-block cprice">
-        <div class="row"><span>A4 size <small>— +₹1,200 per additional character</small></span><span>₹4,000</span></div>
-        <div class="row"><span>12" × 16" (A3) <small>— +₹2,500 per additional character</small></span><span>₹6,000</span></div>
-        <div class="row"><span>12" × 20" <small>— +₹3,200 per additional character</small></span><span>₹8,000</span></div>
-        <div class="row"><span>16" × 23" (A2) <small>— +₹3,500 per additional character</small></span><span>₹12,000</span></div>
-        <div class="row"><span>20" × 25" <small>— +₹4,000 per additional character</small></span><span>₹15,000</span></div>
-        <div class="row"><span>23" × 33" (A1) <small>— +₹4,500 per additional character</small></span><span>₹25,500</span></div>
-        <div class="row"><span>33" × 47" (A0) <small>— +₹5,500 per additional character</small></span><span>₹30,000</span></div>
-        <div class="row"><span>36" × 60" <small>— +₹7,000 per additional character</small></span><span>₹40,000</span></div>
-        <div class="row"><span>60" × 84" (Real life size) <small>— +₹8,000 per additional character</small></span><span>₹60,000</span></div>
+      <div class="price-block cprice" id="customList">
+        <div class="row" data-book="Customised — A4 size (₹4,000)"><span>A4 size <small>— +₹1,200 per additional character</small></span><span>₹4,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 12x16 in (A3) (₹6,000)"><span>12" × 16" (A3) <small>— +₹2,500 per additional character</small></span><span>₹6,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 12x20 in (₹8,000)"><span>12" × 20" <small>— +₹3,200 per additional character</small></span><span>₹8,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 16x23 in (A2) (₹12,000)"><span>16" × 23" (A2) <small>— +₹3,500 per additional character</small></span><span>₹12,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 20x25 in (₹15,000)"><span>20" × 25" <small>— +₹4,000 per additional character</small></span><span>₹15,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 23x33 in (A1) (₹25,500)"><span>23" × 33" (A1) <small>— +₹4,500 per additional character</small></span><span>₹25,500</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 33x47 in (A0) (₹30,000)"><span>33" × 47" (A0) <small>— +₹5,500 per additional character</small></span><span>₹30,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 36x60 in (₹40,000)"><span>36" × 60" <small>— +₹7,000 per additional character</small></span><span>₹40,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 60x84 in (Real life size) (₹60,000)"><span>60" × 84" (Real life size) <small>— +₹8,000 per additional character</small></span><span>₹60,000</span><button class="btn small" type="button">Book</button></div>
       </div>
       <div class="note" style="text-align:center"><b>How to book:</b> tap the button below, send your photo, and Deepika confirms your exact quote — an advance of ₹2,000 blocks your order.<br><button class="btn" data-goto="enquire" style="margin-top:10px">Book a customised painting</button></div>
       <div class="steps">
@@ -901,6 +903,19 @@ document.getElementById('priceList').addEventListener('click', function(e){
   syncSize();
 });
 syncSize();
+
+/* ============ Customised prices -> Book goes to enquiry with that size ============ */
+var customList = document.getElementById('customList');
+if(customList){
+  customList.addEventListener('click', function(e){
+    var row = e.target.closest('.row');
+    if(!row || !row.getAttribute('data-book')) return;
+    selSize = row.getAttribute('data-book');
+    syncSize();
+    document.getElementById('service').value = 'Custom painting';
+    showTab('enquire');
+  });
+}
 
 /* ================= Enquiry form ================= */
 function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
