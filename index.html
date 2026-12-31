@@ -54,6 +54,18 @@
   .step b{display:flex;align-items:center;gap:8px;color:var(--rose);font-size:14.5px}
   .step .n{width:24px;height:24px;border-radius:50%;background:var(--rose);color:#ffe9b0;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:0 0 auto}
   .step p{font-size:13px;color:#5c4b32;margin-top:6px;line-height:1.55}
+
+  /* ---------- Event Experiences ---------- */
+  .exp-sub{margin:22px 22px 0;font-size:21px;color:var(--rose)}
+  .exp-grid{padding:14px 22px 4px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+  .exp-card{background:var(--paper);border:1px solid #ecd9ac;border-radius:14px;overflow:hidden;font-family:Arial,sans-serif;display:flex;flex-direction:column}
+  .exp-card img{width:100%;height:150px;object-fit:cover;display:block;background:#f3e6c8}
+  .exp-card .meta{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+  .exp-card .meta b{color:var(--rose);font-size:15.5px}
+  .exp-card .price{color:#8a6a2f;font-size:15px;font-weight:bold}
+  .exp-card .book{margin-top:auto;padding-top:8px}
+  .exp-card .book a{display:inline-block;text-decoration:none}
+  @media(max-width:520px){.exp-grid{grid-template-columns:1fr 1fr;padding:12px 14px 4px;gap:9px}.exp-sub{margin:20px 14px 0}.exp-card img{height:105px}.exp-card .meta{padding:10px}.exp-card .meta b{font-size:13.5px}.exp-card .price{font-size:13.5px}}
   .game-banner{margin:20px 22px 4px;background:linear-gradient(120deg,var(--rose),var(--rose2) 60%,#b06a5a);border-radius:16px;padding:20px;color:#fff8e6;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;box-shadow:0 10px 26px rgba(122,46,53,.35)}
   .game-banner h3{font-size:22px;color:#ffe9b0}
   .game-banner p{font-family:Arial,sans-serif;font-size:13.5px;line-height:1.55;margin-top:5px;max-width:520px}
@@ -329,6 +341,7 @@
       <button data-tab="gallery">Gallery</button>
       <button data-tab="prices">Live Painting</button>
       <button data-tab="play">Paint &amp; Play</button>
+      <button data-tab="experiences">Event Experiences</button>
       <button data-tab="enquire">Enquire</button>
     </nav>
 
@@ -679,6 +692,31 @@
         <p>Enjoyed painting? Imagine Deepika painting YOUR wedding live.</p>
         <button class="btn" data-goto="enquire">Enquire about your date</button>
       </div>
+    </section>
+
+
+    <!-- ================= EVENT EXPERIENCES ================= -->
+    <section class="tabpage" id="page-experiences">
+      <h2 class="sec">Event Experiences</h2>
+      <p class="secsub">Artistic experiences for your special events — now with our team. Live art, entertainment and memories for you and your guests.</p>
+
+      <h3 class="exp-sub">For the Main Character of the Event</h3>
+      <div class="exp-grid">
+        <div class="exp-card"><img src="images/event-live-painting.jpg" alt="Live Event Painting" loading="lazy"><div class="meta"><b>Live Event Painting</b><span class="price">Starts from ₹27,000</span><span class="book"><a class="btn small" href="https://wa.me/917660834707?text=Hello%20Deepika%20mam%2C%20I%20found%20your%20website%20and%20I%20want%20to%20enquire%20about%20Live%20Event%20Painting%20%28%E2%82%B927%2C000%29%20for%20my%20event." target="_blank" rel="noopener">Book on WhatsApp</a></span></div></div>
+        <div class="exp-card"><img src="images/event-paint-peeling.jpg" alt="Paint Peeling Artwork Reveal Kit" loading="lazy"><div class="meta"><b>Paint Peeling Artwork Reveal Kit</b><span class="price">₹8,000</span><span class="book"><a class="btn small" href="https://wa.me/917660834707?text=Hello%20Deepika%20mam%2C%20I%20found%20your%20website%20and%20I%20want%20to%20enquire%20about%20Paint%20Peeling%20Artwork%20Reveal%20Kit%20%28%E2%82%B98%2C000%29%20for%20my%20event." target="_blank" rel="noopener">Book on WhatsApp</a></span></div></div>
+      </div>
+
+      <h3 class="exp-sub">Activities for Guests in Any Event</h3>
+      <div class="exp-grid">
+        <div class="exp-card"><img src="images/event-caricature.jpg" alt="Live Caricature (3 hrs)" loading="lazy"><div class="meta"><b>Live Caricature (3 hrs)</b><span class="price">₹20,000</span><span class="book"><a class="btn small" href="https://wa.me/917660834707?text=Hello%20Deepika%20mam%2C%20I%20found%20your%20website%20and%20I%20want%20to%20enquire%20about%20Live%20Caricature%20%283%20hrs%29%20%28%E2%82%B920%2C000%29%20for%20my%20event." target="_blank" rel="noopener">Book on WhatsApp</a></span></div></div>
+        <div class="exp-card"><img src="images/event-mehandi.jpg" alt="Still Mehandi" loading="lazy"><div class="meta"><b>Still Mehandi</b><span class="price">₹10,000</span><span class="book"><a class="btn small" href="https://wa.me/917660834707?text=Hello%20Deepika%20mam%2C%20I%20found%20your%20website%20and%20I%20want%20to%20enquire%20about%20Still%20Mehandi%20%28%E2%82%B910%2C000%29%20for%20my%20event." target="_blank" rel="noopener">Book on WhatsApp</a></span></div></div>
+        <div class="exp-card"><img src="images/event-hand-painting.jpg" alt="Painting on Hands for Guests" loading="lazy"><div class="meta"><b>Painting on Hands for Guests</b><span class="price">₹14,000</span><span class="book"><a class="btn small" href="https://wa.me/917660834707?text=Hello%20Deepika%20mam%2C%20I%20found%20your%20website%20and%20I%20want%20to%20enquire%20about%20Painting%20on%20Hands%20for%20Guests%20%28%E2%82%B914%2C000%29%20for%20my%20event." target="_blank" rel="noopener">Book on WhatsApp</a></span></div></div>
+        <div class="exp-card"><img src="images/event-face-painting.jpg" alt="Painting on Face" loading="lazy"><div class="meta"><b>Painting on Face</b><span class="price">₹14,000</span><span class="book"><a class="btn small" href="https://wa.me/917660834707?text=Hello%20Deepika%20mam%2C%20I%20found%20your%20website%20and%20I%20want%20to%20enquire%20about%20Painting%20on%20Face%20%28%E2%82%B914%2C000%29%20for%20my%20event." target="_blank" rel="noopener">Book on WhatsApp</a></span></div></div>
+        <div class="exp-card"><img src="images/event-nail-art.jpg" alt="Nail Art" loading="lazy"><div class="meta"><b>Nail Art</b><span class="price">₹10,000</span><span class="book"><a class="btn small" href="https://wa.me/917660834707?text=Hello%20Deepika%20mam%2C%20I%20found%20your%20website%20and%20I%20want%20to%20enquire%20about%20Nail%20Art%20%28%E2%82%B910%2C000%29%20for%20my%20event." target="_blank" rel="noopener">Book on WhatsApp</a></span></div></div>
+        <div class="exp-card"><img src="images/event-balloon.jpg" alt="Balloon Sculpting" loading="lazy"><div class="meta"><b>Balloon Sculpting</b><span class="price">₹14,000</span><span class="book"><a class="btn small" href="https://wa.me/917660834707?text=Hello%20Deepika%20mam%2C%20I%20found%20your%20website%20and%20I%20want%20to%20enquire%20about%20Balloon%20Sculpting%20%28%E2%82%B914%2C000%29%20for%20my%20event." target="_blank" rel="noopener">Book on WhatsApp</a></span></div></div>
+      </div>
+
+      <div class="note" style="text-align:center">Planning an event? Tap Book on any service and Deepika will confirm availability for your date on WhatsApp.<br><button class="btn" data-goto="enquire" style="margin-top:10px">Check your date</button></div>
     </section>
 
     <!-- ================= ENQUIRE ================= -->
