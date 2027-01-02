@@ -340,6 +340,7 @@
       <button data-tab="home" class="active">Home</button>
       <button data-tab="gallery">Gallery</button>
       <button data-tab="prices">Live Painting</button>
+      <button data-tab="customised">Customised Painting</button>
       <button data-tab="play">Paint &amp; Play</button>
       <button data-tab="experiences">Event Experiences</button>
       <button data-tab="enquire">Enquire</button>
@@ -387,34 +388,13 @@
           <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7a2e35" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6" fill="#b98a2f"/><path d="M3 16l5-4 4 3 4-4 5 5"/></svg></div>
           <b>Custom Paintings</b>
           <p>Portraits &amp; family paintings from your photos, on canvas — couple portraits, family pieces and gifts, finished in her studio and handed over framed-ready.</p>
-          <p style="margin-top:6px"><a href="#" onclick="document.getElementById('customised-details').scrollIntoView({behavior:'smooth'});return false;"><b>See sizes &amp; prices ↓</b></a></p>
+          <p style="margin-top:6px"><a href="#/customised"><b>See sizes &amp; prices →</b></a></p>
         </div>
         <div class="svc">
           <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7a2e35" stroke-width="1.8"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9.5v5l4.5-2.5z" fill="#b98a2f"/></svg></div>
           <b>Pre-recorded Workshop</b>
           <p>Learn painting at your own pace with her recorded workshop. Send an enquiry and Deepika will share how to get access.</p>
         </div>
-      </div>
-
-      <h2 class="sec" id="customised-details">Customised Painting — Sizes &amp; Prices</h2>
-      <p class="secsub">For portraits, full-body figure paintings, landscapes or any other painting — with good quality paints and varnish. Painted on a canvas sheet (unframed, rolled). Prices below are for up to 2 portraits. Extra charge applies from the 3rd portrait onwards.</p>
-      <div class="price-block cprice" id="customList">
-        <div class="row" data-book="Customised — A4 size (₹4,000)"><span>A4 size <small>— +₹1,200 per additional portrait (from 3rd)</small></span><span>₹4,000</span><button class="btn small" type="button">Book</button></div>
-        <div class="row" data-book="Customised — 12x16 in (A3) (₹6,000)"><span>12" × 16" (A3) <small>— +₹2,500 per additional portrait (from 3rd)</small></span><span>₹6,000</span><button class="btn small" type="button">Book</button></div>
-        <div class="row" data-book="Customised — 12x20 in (₹8,000)"><span>12" × 20" <small>— +₹3,200 per additional portrait (from 3rd)</small></span><span>₹8,000</span><button class="btn small" type="button">Book</button></div>
-        <div class="row" data-book="Customised — 16x23 in (A2) (₹12,000)"><span>16" × 23" (A2) <small>— +₹3,500 per additional portrait (from 3rd)</small></span><span>₹12,000</span><button class="btn small" type="button">Book</button></div>
-        <div class="row" data-book="Customised — 20x25 in (₹15,000)"><span>20" × 25" <small>— +₹4,000 per additional portrait (from 3rd)</small></span><span>₹15,000</span><button class="btn small" type="button">Book</button></div>
-        <div class="row" data-book="Customised — 23x33 in (A1) (₹25,500)"><span>23" × 33" (A1) <small>— +₹4,500 per additional portrait (from 3rd)</small></span><span>₹25,500</span><button class="btn small" type="button">Book</button></div>
-        <div class="row" data-book="Customised — 33x47 in (A0) (₹30,000)"><span>33" × 47" (A0) <small>— +₹5,500 per additional portrait (from 3rd)</small></span><span>₹30,000</span><button class="btn small" type="button">Book</button></div>
-        <div class="row" data-book="Customised — 36x60 in (₹40,000)"><span>36" × 60" <small>— +₹7,000 per additional portrait (from 3rd)</small></span><span>₹40,000</span><button class="btn small" type="button">Book</button></div>
-        <div class="row" data-book="Customised — 60x84 in (Real life size) (₹60,000)"><span>60" × 84" (Real life size) <small>— +₹8,000 per additional portrait (from 3rd)</small></span><span>₹60,000</span><button class="btn small" type="button">Book</button></div>
-      </div>
-      <div class="note" style="text-align:center"><b>How to book:</b> tap the button below, send your photo, and Deepika confirms your exact quote — an advance of ₹2,000 blocks your order.<br><button class="btn" data-goto="enquire" style="margin-top:10px">Book a customised painting</button></div>
-      <div class="steps">
-        <div class="step"><b>Free shipping</b><p>Free shipping all over India. Even bigger sizes than these can be made with customisation.</p></div>
-        <div class="step"><b>Backgrounds &amp; detailing</b><p>A simple background is done free. Charges apply for heavy backgrounds or extra elements — floral work, bubbles, bokeh, clouds, buildings, statues — and for heavy-work dresses and pattu material looks that need minute detailing.</p></div>
-        <div class="step"><b>Changes after finalising</b><p>Once the work is discussed, finalised and finished, redoing or changing designs, background, elements or colours carries extra charges.</p></div>
-        <div class="step"><b>Booking &amp; session videos</b><p>An advance of ₹2,000 confirms your order and blocks the slot. Videos from the session are shared on social media — if you are not comfortable with that, please inform Deepika in advance; once a video is uploaded, it will not be deleted.</p></div>
       </div>
 
       <figure class="featured"><img src="images/live-reveal.jpg" alt="A couple holding the live painting Deepika made at their wedding"><figcaption>Painted live at their wedding — and handed over the same evening.</figcaption></figure>
@@ -439,6 +419,30 @@
       <div style="text-align:center;padding:18px 22px 4px">
         <button class="btn secondary" data-goto="gallery">See the gallery</button>
         <button class="btn" data-goto="enquire" style="margin-left:8px">Check your date</button>
+      </div>
+    </section>
+
+    <!-- ================= CUSTOMISED PAINTING ================= -->
+    <section class="tabpage" id="page-customised">
+      <h2 class="sec" id="customised-details">Customised Painting — Sizes &amp; Prices</h2>
+      <p class="secsub">For portraits, full-body figure paintings, landscapes or any other painting — with good quality paints and varnish. Painted on a canvas sheet (unframed, rolled). Prices below are for up to 2 portraits. Extra charge applies from the 3rd portrait onwards.</p>
+      <div class="price-block cprice" id="customList">
+        <div class="row" data-book="Customised — A4 size (₹4,000)"><span>A4 size <small>— +₹1,200 per additional portrait (from 3rd)</small></span><span>₹4,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 12x16 in (A3) (₹6,000)"><span>12" × 16" (A3) <small>— +₹2,500 per additional portrait (from 3rd)</small></span><span>₹6,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 12x20 in (₹8,000)"><span>12" × 20" <small>— +₹3,200 per additional portrait (from 3rd)</small></span><span>₹8,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 16x23 in (A2) (₹12,000)"><span>16" × 23" (A2) <small>— +₹3,500 per additional portrait (from 3rd)</small></span><span>₹12,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 20x25 in (₹15,000)"><span>20" × 25" <small>— +₹4,000 per additional portrait (from 3rd)</small></span><span>₹15,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 23x33 in (A1) (₹25,500)"><span>23" × 33" (A1) <small>— +₹4,500 per additional portrait (from 3rd)</small></span><span>₹25,500</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 33x47 in (A0) (₹30,000)"><span>33" × 47" (A0) <small>— +₹5,500 per additional portrait (from 3rd)</small></span><span>₹30,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 36x60 in (₹40,000)"><span>36" × 60" <small>— +₹7,000 per additional portrait (from 3rd)</small></span><span>₹40,000</span><button class="btn small" type="button">Book</button></div>
+        <div class="row" data-book="Customised — 60x84 in (Real life size) (₹60,000)"><span>60" × 84" (Real life size) <small>— +₹8,000 per additional portrait (from 3rd)</small></span><span>₹60,000</span><button class="btn small" type="button">Book</button></div>
+      </div>
+      <div class="note" style="text-align:center"><b>How to book:</b> tap the button below, send your photo, and Deepika confirms your exact quote — an advance of ₹2,000 blocks your order.<br><button class="btn" data-goto="enquire" style="margin-top:10px">Book a customised painting</button></div>
+      <div class="steps">
+        <div class="step"><b>Free shipping</b><p>Free shipping all over India. Even bigger sizes than these can be made with customisation.</p></div>
+        <div class="step"><b>Backgrounds &amp; detailing</b><p>A simple background is done free. Charges apply for heavy backgrounds or extra elements — floral work, bubbles, bokeh, clouds, buildings, statues — and for heavy-work dresses and pattu material looks that need minute detailing.</p></div>
+        <div class="step"><b>Changes after finalising</b><p>Once the work is discussed, finalised and finished, redoing or changing designs, background, elements or colours carries extra charges.</p></div>
+        <div class="step"><b>Booking &amp; session videos</b><p>An advance of ₹2,000 confirms your order and blocks the slot. Videos from the session are shared on social media — if you are not comfortable with that, please inform Deepika in advance; once a video is uploaded, it will not be deleted.</p></div>
       </div>
     </section>
 
@@ -851,14 +855,25 @@
 
 <script>
 /* ================= Tabs & routing ================= */
-var TABS = ['home','gallery','prices','play','experiences','enquire'];
+var TABS = ['home','gallery','prices','customised','play','experiences','enquire'];
+var TAB_ALIASES = {'customised-details':'customised','customised-painting':'customised','custom':'customised'};
+function tabFromHash(){
+  var id = location.hash.replace('#/','').replace('#','');
+  return TAB_ALIASES[id] || id || 'home';
+}
 function showTab(id, updateHash){
+  id = TAB_ALIASES[id] || id;
   if(TABS.indexOf(id) === -1) id = 'home';
   TABS.forEach(function(t){
     document.getElementById('page-' + t).classList.toggle('active', t === id);
   });
   document.querySelectorAll('#tabNav button').forEach(function(b){
-    b.classList.toggle('active', b.getAttribute('data-tab') === id);
+    var isActive = b.getAttribute('data-tab') === id;
+    b.classList.toggle('active', isActive);
+    if(isActive){
+      var nav = document.getElementById('tabNav');
+      nav.scrollTo({left: Math.max(0, b.offsetLeft - (nav.clientWidth - b.offsetWidth) / 2), behavior: 'smooth'});
+    }
   });
   if(updateHash !== false){
     try{ history.pushState(null, '', '#/' + id); }catch(e){ location.hash = '#/' + id; }
@@ -874,9 +889,9 @@ document.addEventListener('click', function(e){
   if(g) showTab(g.getAttribute('data-goto'));
 });
 window.addEventListener('hashchange', function(){
-  showTab(location.hash.replace('#/','').replace('#',''), false);
+  showTab(tabFromHash(), false);
 });
-showTab(location.hash.replace('#/','').replace('#','') || 'home', false);
+showTab(tabFromHash(), false);
 
 /* ================= Gallery filter ================= */
 document.getElementById('galleryFilters').addEventListener('click', function(e){
